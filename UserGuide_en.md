@@ -46,5 +46,5 @@ create table app1.dummies (
 ## Other information
 
 Generating CRUD is realized with Apache Velocity. If you edit velocity templates, you can customize generating source codes.  
-Template files are following directory.  
+Template files are in the following directory.  
 `$(fondue-root)/framework/src/main/resources/fondue/gen`
